@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Syura</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculator">
+        <div class="nlp-container">
+            <input type="text" id="nlp-input" placeholder="Ketik perintah...">
+            <button id="process-btn" onclick="handleProcess()">Proses</button>
+        </div>
+
+        <div class="display">
+            <div id="result">0</div>
+        </div>
+
+        <div class="buttons">
+            <button class="btn gray" onclick="clearDisplay()">AC</button>
+            <button class="btn gray" onclick="backspace()">⌫</button>
+            <button class="btn gray" onclick="appendToDisplay('%')">%</button>
+            <button class="btn orange" onclick="appendToDisplay('/')">÷</button>
+
+            <button class="btn dark-gray" onclick="appendToDisplay('7')">7</button>
+            <button class="btn dark-gray" onclick="appendToDisplay('8')">8</button>
+            <button class="btn dark-gray" onclick="appendToDisplay('9')">9</button>
+            <button class="btn orange" onclick="appendToDisplay('*')">×</button>
+
+            <button class="btn dark-gray" onclick="appendToDisplay('4')">4</button>
+            <button class="btn dark-gray" onclick="appendToDisplay('5')">5</button>
+            <button class="btn dark-gray" onclick="appendToDisplay('6')">6</button>
+            <button class="btn orange" onclick="appendToDisplay('-')">−</button>
+
+            <button class="btn dark-gray" onclick="appendToDisplay('1')">1</button>
+            <button class="btn dark-gray" onclick="appendToDisplay('2')">2</button>
+            <button class="btn dark-gray" onclick="appendToDisplay('3')">3</button>
+            <button class="btn orange" onclick="appendToDisplay('+')">+</button>
+
+            <button class="btn dark-gray span-two" onclick="appendToDisplay('0')">0</button>
+            <button class="btn dark-gray" onclick="appendToDisplay('.')">,</button>
+            <button class="btn orange" onclick="calculate()">=</button>
+        </div>
+
+        <div id="answer-modal" class="modal">
+            <div class="modal-content">
+                <span class="close-button" onclick="closeModal()">&times;</span>
+                <div class="modal-header">
+                    
+                    <h3 id="modal-title">Syura</h3>
+                </div>
+                <div class="modal-divider"></div>
+                <p id="modal-body">Memproses jawaban...</p>
+                <div class="modal-footer">
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
